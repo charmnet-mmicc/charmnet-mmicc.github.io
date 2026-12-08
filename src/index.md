@@ -19,6 +19,7 @@ The CHaRMNET Mathematical Multifaceted Integrated Capability Center (MMICC) is m
 
 Date                | Message
 ------------------  | -----------------------------------------------------------------
+Dec 07, 2026      | CHaRMNET holds 2026 annual meeting at Georgia Tech Global Learning Center. [Agenda](https://docs.google.com/spreadsheets/d/1WhlYML_GhfyF3Ka6nSITd5YvOzGcfIVv/edit?gid=1338154554#gid=1338154554)
 Oct 08, 2026      | Congratulations to CHaRMNET team member, Joshua Burby, on receiving the [2026 DoE Early Career Awards](https://science.osti.gov/-/media/funding/pdf/Awards-Lists/2026/Awards-List-Spreadsheet-ECRP-FY26.pdf). 
 Aug 03, 2026      | CHaRMNET team member, Dr. David Bortz, has been awarded DoE Genesis Phase I grant. 
 May 22, 2026      | Congratulations to Hamad El Kahza, on receiving the [Mark Kac Postdoctoral Fellowship at LANL](https://cdn.lanl.gov/files/postdoc-program-brochure-2023_357ea.pdf). 
