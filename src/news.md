@@ -2,8 +2,7 @@
 
 <img width=400px, style="margin:-90px"> | |
 ------------------|-----------------------------------------------------------------
-Dec 07, 2026      | CHaRMNET holds 2026 annual meeting at Georgia Tech Global Learning Center. [Agenda](https://docs.google.com/spreadsheets/d/1WhlYML_GhfyF3Ka6nSITd5YvOzGcfIVv/edit?gid=1338154554#gid=1338154554)
-![](img/CHaRMNET_1.jpg)
+Dec 07, 2026      | CHaRMNET holds 2026 annual meeting at Georgia Tech Global Learning Center. [Agenda](https://docs.google.com/spreadsheets/d/1WhlYML_GhfyF3Ka6nSITd5YvOzGcfIVv/edit?gid=1338154554#gid=1338154554) [Group Photo](img/CHaRMNET_1.jpg)
 Oct 08, 2026      | Congratulations to CHaRMNET team member, Joshua Burby, on receiving the [2026 DoE Early Career Awards](https://science.osti.gov/-/media/funding/pdf/Awards-Lists/2026/Awards-List-Spreadsheet-ECRP-FY26.pdf) for this work on "Sidestepping Grad's Conjecture". 
 Aug 03, 2026      | CHaRMNET team member Dr. David Bortz led Phase I project, "Weak-Form Agentic Digital Twins for Real-Time Control of Magnetically Confined Fusion Systems Under Sparse Observation" has been awarded [DoE Genesis grant](https://www.colorado.edu/amath/2026/07/30/david-bortz-awarded-department-energy-genesis-mission-grant). 
 May 22, 2026      | Congratulations to Hamad El Kahza, on receiving the [Mark Kac Postdoctoral Fellowship at LANL](https://cdn.lanl.gov/files/postdoc-program-brochure-2023_357ea.pdf). 
