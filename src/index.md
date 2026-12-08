@@ -25,10 +25,8 @@ Aug 03, 2026      | CHaRMNET team member, Dr. David Bortz, has been awarded DoE 
 May 22, 2026      | Congratulations to Hamad El Kahza, on receiving the [Mark Kac Postdoctoral Fellowship at LANL](https://cdn.lanl.gov/files/postdoc-program-brochure-2023_357ea.pdf). 
 Apr 22, 2026      | Congratulations to CHaRMNET team member, Bill Sands, on receiving the [Nicholas C. Metropolis Postdoctoral Fellowship](https://cdn.lanl.gov/files/postdoc-program-brochure-2023_357ea.pdf) at Los Alamos National Laboratory. 
 Apr 08, 2026      | Congratulations to April Tran, CHaRMNET supported graduate student, on being selected for the [Wilkinson fellowship at Argonne](https://www.anl.gov/mcs/wilkinson-postdoctoral-fellowship-in-scientific-computing).
-Jan 14, 2026      | Congratulations to team members William Taitano (LANL) and Qi Tang (Georgia Tech) on being selected for the 2025 DOE Early Career Research Program (ECRP).
+Jan 14, 2026      | Congratulations to team members William Taitano (LANL) and Qi Tang (Georgia Tech) on being selected for the [2025 DOE Early Career Award](https://science.osti.gov/-/media/early-career/pdf/1ECRP-PubAbstracts-FY2025.pdf).
 Sep 15, 2025      | CMSE department, founded by CHaRMNET director Andrew Christlieb, [celebrates 10 years of innovation](https://engineering.msu.edu/news-events/news/2025/09/15/cmse-celebrates-10th-anniversary). 
-Aug 29, 2025      | CHaRMNET director Andrew Christlieb joined IMSI Carry the Two podcast, talking about [Fusion Energy](https://www.imsi.institute/podcast/emerging-technologies-episode-3-fusion-energy/).
-
 
 
 &nbsp;
